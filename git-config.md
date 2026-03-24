@@ -1,4 +1,4 @@
-### ```git config```
+
 
 ```php 
 git --version                              #Узнать последнюю версию
