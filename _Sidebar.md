@@ -1,0 +1,7 @@
+- [```git config```](https://github.com/uniqcle/Web-Environment/wiki/GIT#git-config), [```.gitignore```](https://github.com/uniqcle/Web-Environment/wiki/GIT#gitignore)
+- [```git clone```](https://github.com/uniqcle/Web-Environment/wiki/GIT#git-clone), [```git add```](https://github.com/uniqcle/Web-Environment/wiki/GIT#git-add)
+- [```git commit```](https://github.com/uniqcle/Web-Environment/wiki/GIT#git-commit), [```cancel commits```]()
+- [```git remote```](https://github.com/uniqcle/Web-Environment/wiki/GIT#git-remote)
+- [```git branch```](https://github.com/uniqcle/Web-Environment/wiki/GIT#git-branch)
+- [```git merge```](https://github.com/uniqcle/Web-Environment/wiki/GIT#git-merge)
+- [```git log```](https://github.com/uniqcle/Web-Environment/wiki/GIT#git-log)
